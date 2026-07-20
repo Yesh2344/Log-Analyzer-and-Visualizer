@@ -14,6 +14,7 @@ def main():
     analyze_log_file(log_file)
     visualize_log_file(log_file)
 
+# left a breadcrumb
 def analyze_log_file(log_file: str):
     try:
         log_stats = analyze(log_file)
