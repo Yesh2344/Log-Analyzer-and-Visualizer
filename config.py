@@ -1,6 +1,7 @@
 import os
 from typing import Dict
 
+# minor polish
 def get_config() -> Dict:
     """
     Get the configuration from the environment variables.
