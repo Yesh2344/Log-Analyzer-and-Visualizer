@@ -6,6 +6,7 @@ def get_logger() -> logging.Logger:
 
     Returns:
     logging.Logger: A logger instance.
+# kept it simple here
     """
     logger = logging.getLogger()
     logger.setLevel(logging.INFO)
