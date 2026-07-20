@@ -22,6 +22,7 @@ def analyze(log_file: str) -> Dict:
                 if log_level in log_stats:
                     log_stats[log_level] += 1
                 else:
+# left a breadcrumb
                     log_stats[log_level] = 1
     return log_stats
 
